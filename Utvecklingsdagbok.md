@@ -8,3 +8,15 @@ Bestämma vilken typ av många till många relation hemsidan skulle ha.
 ### Vad ska jag göra nästa gång?
 Göra klart skissen på gränssnittet och göra ett ER-diagram för databasen. Ska förhoppningsvis också börja koda lite HTML. 
 
+2018-03-22
+
+### Vad har jag gjort?
+Klar med skissarna och skapat ett ungefärligt ER-diagram, samt börjat utveckla grunderna på hemsidan. 
+
+### Vad var svårt? / Vad hade jag problem med?
+
+Kopplingarna inom ER-diagrammet, men löste det snabbt.
+
+### Vad ska jag göra nästa gång?
+Skapa databasen för tjänsten samt fortsätta utveckla hemsidan.  
+
