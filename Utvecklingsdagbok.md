@@ -15,8 +15,19 @@ Klar med skissarna och skapat ett ungefärligt ER-diagram, samt börjat utveckla
 
 ### Vad var svårt? / Vad hade jag problem med?
 
-Kopplingarna inom ER-diagrammet, men löste det snabbt.
+Kopplingarna och relationer inom ER-diagrammet, men löste det snabbt.
 
 ### Vad ska jag göra nästa gång?
-Skapa databasen för tjänsten samt fortsätta utveckla hemsidan.  
+Skapa databasen för tjänsten samt göra sekvensdiagram.
+
+2018-03-29
+
+### Vad har jag gjort?
+Lagt in delarna i projektbeskrivningen och gjort klart sekvensdiagram, samt jobbat på databasen.
+
+### Vad var svårt? / Vad hade jag problem med?
+Exakt hur sekvensdiagram fungerar fick jag lite problem med. Men efter lite research löste det sig.
+
+### Vad ska jag göra nästa gång?
+Börja att utveckla hemsidan och dess funktioner på riktigt.
 
