@@ -31,3 +31,14 @@ Exakt hur sekvensdiagram fungerar fick jag lite problem med. Men efter lite rese
 ### Vad ska jag göra nästa gång?
 Börja att utveckla hemsidan och dess funktioner på riktigt.
 
+2018-04-12
+
+### Vad har jag gjort?
+Kodat klart första sidan, både funktionalitet och css.
+
+### Vad var svårt? / Vad hade jag problem med?
+Fick lite problem med javascript och animationer, löstes dock senare.
+
+### Vad ska jag göra nästa gång?
+Börja utveckla själva "shoppen".
+
