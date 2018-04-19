@@ -42,3 +42,15 @@ Fick lite problem med javascript och animationer, löstes dock senare.
 ### Vad ska jag göra nästa gång?
 Börja utveckla själva "shoppen".
 
+2018-04-19
+
+### Vad har jag gjort?
+Skapat login sidan och lagt in formulär och lite css.
+
+### Vad var svårt? / Vad hade jag problem med?
+
+Glömde avsluta mina forms med end-tag, så skapades lite problem, men kom över det hyfsat snabbt. Annars gick allt annat bra.
+
+### Vad ska jag göra nästa gång?
+Göra klart login-systemet och börja på någon annan funktion om jag hinner.
+
