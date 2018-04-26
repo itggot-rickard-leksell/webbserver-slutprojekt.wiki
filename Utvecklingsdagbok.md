@@ -54,3 +54,15 @@ Glömde avsluta mina forms med end-tag, så skapades lite problem, men kom över
 ### Vad ska jag göra nästa gång?
 Göra klart login-systemet och börja på någon annan funktion om jag hinner.
 
+2018-04-26
+
+### Vad har jag gjort?
+Gjort klart login-systemet med hjälp av modules. 
+
+### Vad var svårt? / Vad hade jag problem med?
+
+Hade problem med att få inloggningssystemet att fungera med modules, eftersom man inte kan använda redirect och session osv. Men löste det sen. 
+
+### Vad ska jag göra nästa gång?
+Själva shoppen, lägga in produkter, bilder, priser osv.
+
