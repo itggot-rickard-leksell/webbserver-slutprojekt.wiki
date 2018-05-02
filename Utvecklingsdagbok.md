@@ -66,3 +66,16 @@ Hade problem med att få inloggningssystemet att fungera med modules, eftersom m
 ### Vad ska jag göra nästa gång?
 Själva shoppen, lägga in produkter, bilder, priser osv.
 
+2018-04-28 - 2018-05-02
+
+### Vad har jag gjort?
+Gjort klart alla funktioner på hemsidan + css.
+
+### Vad var svårt? / Vad hade jag problem med?
+
+Det svåraste var nog att få databaserna att fungera med hemsidan, till exempel att ta bort order, lägga till order, se olika orders och filtrera listor med hjälp av databaserna. 
+
+### Vad ska jag göra nästa gång?
+Nästa gång skall jag lägga till eventuella förbättringar, t.ex att åtgärda cross-site-scripting etc. Kanske också lägger till något på min projektbeskrivning.
+
+
