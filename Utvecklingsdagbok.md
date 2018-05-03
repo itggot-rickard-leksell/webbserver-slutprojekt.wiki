@@ -81,7 +81,7 @@ Nästa gång skall jag lägga till eventuella förbättringar, t.ex att åtgärd
 2018-05-03
 
 ### Vad har jag gjort?
-Idag har jag finslipat det sista. Jag har lagt till några modules för att göra koden ännu mer lättläst och strukturerad. jag har även åtgärdat cross-site-scripting genom att skapa en funktion som "replacear" vissa karaktärer inom de "farliga" inputsen så att exempelvis ingen användare kan skriva egen kod där. Jag har även förhindrat användandet av "otillåtna" tecken inom vissa inputs, som till exempel username eller "item-quantity". På grund av detta har jag skapat en till sida som fungerar som "error" sida om något av ovanstående skulle ske. Jag har även slutfört min projektbeskrivning, genom att skriva om min filstruktur.
+Idag har jag finslipat det sista. Jag har lagt till några modules för att göra koden ännu mer lättläst och strukturerad. Jag har även åtgärdat cross-site-scripting genom att skapa en funktion som "replacear" vissa karaktärer inom de "farliga" inputsen så att exempelvis ingen användare kan skriva egen kod där. Jag har även förhindrat användandet av "otillåtna" tecken inom vissa inputs, som till exempel username eller "item-quantity". På grund av detta har jag skapat en till sida som fungerar som "error" sida om något av ovanstående skulle ske. Jag har även slutfört min projektbeskrivning, genom att skriva om min filstruktur.
 
 ### Vad var svårt? / Vad hade jag problem med?
 
